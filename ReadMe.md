@@ -7,7 +7,7 @@
 - [Polymorphism](polymorphism.cpp)
 - [Composition](composition.cpp)
 
-## SOLID Principle
+## SOLID Principles
 - [Single Reponsible Principle ](single_responsibility_principle.cpp)
 - [Open Close Principle](open-close-principle.cpp)
 - [Liskov's Substitution Principle](liskovSubstitutionPrinciple.cpp)
@@ -15,11 +15,11 @@
 - [Interface Seggragation Principle](interfaceSegreggationPrinciple.cpp)
 - [Dependency Inversion Principle](dependencyInversionPrinciple.cpp)
 
-## Desing Patterns
+## Design Patterns
 
 ### Creational Design Pattern
 - [Factory Method Pattern](factory_method.cpp)
-- [Abstract Factory Method](abstract_factory_method.cpp)
+- [Abstract Factory Method Pattern](abstract_factory_method.cpp)
 - [Singleton Design Pattern](singleton_Design_Pattern.cpp)
 - [Prototype Design Pattern](prototype_design_pattern.cpp)
 - [Builder Design Pattern](Builder_design_pattern.cpp)
@@ -31,7 +31,7 @@
 - [Facade Design Pattern](facade_design_pattern.cpp)
 - [Flyweight Design Pattern]()
 - [Proxy Design Pattern]()
-- [Bridge Design Pattern]()
+- [Bridge Design Pattern](Bridge_design_pattern.cpp)
 
 ### Behavioural Design Pattern 
 - [Observer Design Pattern](observer_design_Pattern.cpp)
