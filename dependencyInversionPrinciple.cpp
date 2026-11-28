@@ -90,7 +90,7 @@ public:
 
 int main(){
     Application_DIP_Followed app1(new SQLInstance());
-    Application_DIP_Followed app1(new MongoInstance());
-    Application_DIP_Followed app1(new CassandraInstance());
+    Application_DIP_Followed app2(new MongoInstance());
+    Application_DIP_Followed app3(new CassandraInstance());
     return 0;
 }

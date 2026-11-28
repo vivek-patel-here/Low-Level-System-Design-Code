@@ -36,7 +36,7 @@ public:
     static Singleton* getEagerInstance(){
         return instance;
     }
-
+    
 };
 
 Singleton* Singleton::instance = nullptr;

@@ -34,11 +34,11 @@ public:
     }
 };
 
-class ICommand{
+class Command{
 private:
     Appliance* device;
 public:
-    ICommand(Appliance* appliance){
+    Command(Appliance* appliance){
         this->device=appliance;
     }
     void execute(){
@@ -47,14 +47,14 @@ public:
     void undo(){
         this->device->Off();
     }
-    ~ICommand(){
+    ~Command(){
         delete device;
     }
 };
 
 class Remote{
 private:
-    vector<ICommand*> commands;
+    vector<Command*> commands;
     vector<bool> state; 
 public:
     Remote(){
@@ -62,7 +62,7 @@ public:
         this->state.resize(0);
     }
 
-    void addCommand(ICommand* cmd){
+    void addCommand(Command* cmd){
         this->commands.push_back(cmd);
         state.push_back(false);
     }
@@ -87,9 +87,9 @@ int main(){
     Appliance* fan = new Appliance("Fan");
     Appliance* musicSystem = new Appliance("Music System");
 
-    ICommand* lightBtn = new ICommand(light);
-    ICommand* fanBtn = new ICommand(fan);
-    ICommand* musicSysBtn = new ICommand(musicSystem);
+    Command* lightBtn = new Command(light);
+    Command* fanBtn = new Command(fan);
+    Command* musicSysBtn = new Command(musicSystem);
 
     remote->addCommand(lightBtn);
     remote->addCommand(fanBtn);

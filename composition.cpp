@@ -35,9 +35,9 @@ public:
     vector<Book*> bookList;
 
     Library(){
-        Book* b1 = new Book("COCSC110","Vivek Kurmi","basic Programming Paradigms","TCP Publications");
-        Book* b2 = new Book("COCSC111","Vivek Kurmi","Intermediate Programming Idiology","TCP Publications");
-        Book* b3 = new Book("COCSC112","Vivek Kurmi","Advanced Programming Techniques","TCP Publications");
+        Book* b1 = new Book("COCSC110","Vivek Patel","basic Programming Paradigms","TCP Publications");
+        Book* b2 = new Book("COCSC111","Vivek Patel","Intermediate Programming Idiology","TCP Publications");
+        Book* b3 = new Book("COCSC112","Vivek Patel","Advanced Programming Techniques","TCP Publications");
         this->bookList.push_back(b1);
         this->bookList.push_back(b2);
         this->bookList.push_back(b3);
