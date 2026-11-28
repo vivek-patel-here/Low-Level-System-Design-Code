@@ -30,7 +30,7 @@
 - [Decorator Design Pattern](Decorator_design_pattern.cpp)
 - [Facade Design Pattern](facade_design_pattern.cpp)
 - [Flyweight Design Pattern]()
-- [Proxy Design Pattern]()
+- [Proxy Design Pattern](proxy_design_pattern.cpp)
 - [Bridge Design Pattern](Bridge_design_pattern.cpp)
 
 ### Behavioural Design Pattern 
