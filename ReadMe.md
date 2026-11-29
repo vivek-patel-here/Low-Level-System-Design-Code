@@ -29,7 +29,7 @@
 - [Composite Design Pattern](composite_design_pattern.cpp)
 - [Decorator Design Pattern](Decorator_design_pattern.cpp)
 - [Facade Design Pattern](facade_design_pattern.cpp)
-- [Flyweight Design Pattern]()
+- [Flyweight Design Pattern](fly_weight_design_pattern.cpp)
 - [Proxy Design Pattern](proxy_design_pattern.cpp)
 - [Bridge Design Pattern](Bridge_design_pattern.cpp)
 
@@ -37,6 +37,6 @@
 - [Observer Design Pattern](observer_design_Pattern.cpp)
 - [Strategy Design Pattern](strategyDesignPattern.cpp)
 - [Command Design Pattern](CommandDesignPattern.cpp)
-- [State Design Pattern]()
+- [State Design Pattern](state_design_pattern.cpp)
 - [Template Design Pattern](template_design_pattern.cpp)
 - [Chain of Responsible Pattern]()
