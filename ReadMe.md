@@ -40,3 +40,7 @@
 - [State Design Pattern](state_design_pattern.cpp)
 - [Template Design Pattern](template_design_pattern.cpp)
 - [Chain of Responsible Pattern](chain_of_resp.cpp)
+- [Mediator Design Pattern](mediator_design_patter.cpp)
+
+## Projects
+- Project 1
