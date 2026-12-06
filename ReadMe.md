@@ -1,5 +1,5 @@
 # Low Level System Design 
-
+Low-Level Design (LLD)—often called Object-Oriented Design (OOD)—is how you structure classes, interfaces, data models, methods, and state transitions to turn software requirements into clean, maintainable code.
 ## Object Oriented Programming
 - [Abstraction](abstraction.cpp) 
 - [Inheritence](inheritence.cpp)
@@ -34,7 +34,7 @@
 - [Bridge Design Pattern](Bridge_design_pattern.cpp)
 
 ### Behavioural Design Pattern 
-- [Observer Design Pattern](observer_design_Pattern.cpp)
+- [Observer Design Pattzern](observer_design_Pattern.cpp)
 - [Strategy Design Pattern](strategyDesignPattern.cpp)
 - [Command Design Pattern](CommandDesignPattern.cpp)
 - [State Design Pattern](state_design_pattern.cpp)
@@ -43,4 +43,5 @@
 - [Mediator Design Pattern](mediator_design_patter.cpp)
 
 ## Projects
-- Project 1
+- Project 1 : [Document Editor](./Project_1_Document_Editor/code.cpp)
+- Project 2 : [Notification System](./Project_2_Notification_System/code.cpp)
