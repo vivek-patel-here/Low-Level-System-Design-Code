@@ -42,6 +42,7 @@ Low-Level Design (LLD)—often called Object-Oriented Design (OOD)—is how you 
 - [Chain of Responsible Pattern](chain_of_resp.cpp)
 - [Mediator Design Pattern](mediator_design_patter.cpp)
 - [Visitor Design Pattern](visitor_design_pattern.cpp)
+- [Iterator Design Pattern](iterator_design_pattern.cpp)
 
 
 ## Projects
