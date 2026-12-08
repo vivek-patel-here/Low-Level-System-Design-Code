@@ -46,8 +46,7 @@ Low-Level Design (LLD)—often called Object-Oriented Design (OOD)—is how you 
 - [Memento Design Pattern]()
 - [Null Object Pattern](null_object_pattern.cpp)
 
-## Anti Patterns
-- 
+### [Anti Design Patterns](Anti_Pattern.txt)
 
 ## Projects
 - Project 1 : [Document Editor](./Project_1_Document_Editor)

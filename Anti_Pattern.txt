@@ -1,0 +1,46 @@
+Anti Design Pattern 
+---------------------
+** These are the mistakes commonly done by developer while developing an application.
+** Anti Patterns :-
+
+1. GOD Object :-
+    * We should avoid creating God Object.
+    * God Object is a object that handles so many responsibilites solely.
+    * Rather we should try to delegate the reposibilities to other object while 
+      creating single Entry Point.
+
+2. Spaghetti Code :-
+    * We should avoid cross dependency of classed and objects on one another .
+    * This makes overall code less readable , hard to understand and debug.
+    * Rather we should follow SOLID principle and Design Pattern to ensure loosely
+      coupled and scalable code.
+
+3. Hard Coding Things :-
+    * We should avoid har coding things wherever possible.
+    * Rather we should prefer them setting in constructor or using setters.
+
+4. Gold Plating (Over-Engineering) :-
+    * We should avoid over compleing and over optimizing application 
+    * for Ex : Rather then using startegy for everything , use it for only dynamic properties.
+
+5. Follow DRY (DO NOT REPEAT YOURSELF) :-
+    * Do not repeat Yourself
+    * Put the segment that is used often , make it individual method or startegy.
+
+6. Constructor Overloading :-
+    * Do not make soo many constructor based on every PnC of arguments.
+    * Rather use Builder Design Pattern
+
+7. Overuse of Getter and Setters :-
+    * Do not creater getter and setter for all the data members.
+    * Rather provided getter and/or setter for properties that actually requires it.
+
+8. Premature optimizing :-
+    * We should avoid optimising application until it works.
+    * First make it work then make it optimised
+    * Rather then making everything as a strategy , change only what varies.
+
+9. Avoid Inheritance :- 
+    * Use inheritance only wioth interfaces to make concrete classes.
+    * Prefer composition over inheritance whereever possible.
+       
