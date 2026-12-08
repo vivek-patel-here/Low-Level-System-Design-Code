@@ -14,7 +14,12 @@
 #include <climits>
 using namespace std;
 
+/*
+    Iterator Design pattern
 
+    This design Pattern is used to abstract the iteration logic and Provide a mechanism to iterator 
+    the underlying data structure without showing actual implementation of data structure.
+*/
 
 // iterator interface
 class Iterator_{
