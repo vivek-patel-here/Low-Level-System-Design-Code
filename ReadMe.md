@@ -51,3 +51,4 @@ Low-Level Design (LLD)—often called Object-Oriented Design (OOD)—is how you 
 ## Projects
 - Project 1 : [Document Editor](./Project_1_Document_Editor)
 - Project 2 : [Notification System](./Project_2_Notification_System)
+- Project 3 : [Music Player System](./Project_3_Music_Player_System)
